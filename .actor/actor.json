@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "us-treasury-fiscal-monitor",
+  "title": "US Treasury Fiscal Data, Interest Rates & FX Monitor",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "readme": "../README.md"
+}

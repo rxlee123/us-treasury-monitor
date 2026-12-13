@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Treasury results",
+  "properties": {
+    "records": {
+      "type": "string",
+      "title": "Observations",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Treasury observations",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "dataset": {
+      "title": "Dataset",
+      "description": "Choose one series family or blend all three.",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "all",
+        "avg_interest_rates",
+        "debt_to_penny",
+        "rates_of_exchange"
+      ],
+      "default": "all"
+    },
+    "startDate": {
+      "title": "First date",
+      "description": "Inclusive YYYY-MM-DD. Overrides daysBack.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "daysBack": {
+      "title": "Days back",
+      "description": "Calendar days including today UTC.",
+      "type": "integer",
+      "editor": "number",
+      "default": 365,
+      "minimum": 1,
+      "maximum": 36500
+    },
+    "security": {
+      "title": "Security",
+      "description": "Exact security description such as Treasury Bills. Interest rates only.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "currency": {
+      "title": "Currency",
+      "description": "Exact currency name such as Yen. FX only.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "maxItems": {
+      "title": "Maximum records",
+      "description": "Total across selected datasets.",
+      "type": "integer",
+      "editor": "number",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 10000
+    }
+  }
+}
