@@ -23,3 +23,5 @@ The default Apify dataset contains `dataset`, `series`, `recordDate`, `value`, `
 Use Python 3.12. Install with `python -m pip install -r requirements.txt pytest`, run offline tests with `python -m pytest -q`, then run `python main.py` for a live fetch. Local input can be supplied in `storage/key_value_stores/default/INPUT.json`. Local runs and non-PPE runs skip charging. The optional `record-monitored` hook uses a stable observation key and checks the platform event allowance before each charge. Charging and dataset writes are separate operations.
 
 MIT licensed. Independent project, unaffiliated with the U.S. Treasury.
+
+Project homepage: https://rxlee123.github.io/
