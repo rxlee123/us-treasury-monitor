@@ -28,4 +28,4 @@ Use Python 3.12. Install with `python -m pip install -r requirements.txt pytest`
 
 MIT licensed. Independent project, unaffiliated with the U.S. Treasury.
 
-Project homepage: https://rxlee123.github.io/
+[RannyX on Apify](https://apify.com/rannyx) · [Live data monitors](https://rxlee123.github.io/#apify) · [7-in-1 Developer Suite ($49)](https://rxlee3.gumroad.com/l/memccg)
