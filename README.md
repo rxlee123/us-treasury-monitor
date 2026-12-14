@@ -18,6 +18,10 @@ Choose `avg_interest_rates` (monthly average rates by security), `debt_to_penny`
 
 The default Apify dataset contains `dataset`, `series`, `recordDate`, `value`, `valueExact` (decimal string for lossless amounts), `unit`, `previousDate`, `delta` and `sourceUrl`. Use dataset, series and date together as a unique key. The most recent effective FX revision wins for each date. Delta equals the current value minus the preceding same-series observation inside the window, in percentage points, USD or currency units per USD. Missing values or comparisons yield null deltas. For example, 4.10 percent after 4.00 percent yields a delta of 0.10 percentage points.
 
+## Pay per event
+
+Proposed Console event `record-monitored` (Record monitored): **$0.003 per unique Treasury observation per run**. At that rate, 100 observations would cost $0.30 in event charges. Empty results incur no event charges. The same observation can be charged again in a later run. Check the published Pricing tab for actual rates. Local runs skip billing.
+
 ## Development
 
 Use Python 3.12. Install with `python -m pip install -r requirements.txt pytest`, run offline tests with `python -m pytest -q`, then run `python main.py` for a live fetch. Local input can be supplied in `storage/key_value_stores/default/INPUT.json`. Local runs and non-PPE runs skip charging. The optional `record-monitored` hook uses a stable observation key and checks the platform event allowance before each charge. Charging and dataset writes are separate operations.
